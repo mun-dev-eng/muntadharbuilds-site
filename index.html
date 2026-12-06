@@ -3,106 +3,77 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="MuntadharBuilds is an independent software studio exploring AI-assisted customer support and practical tools for everyday work.">
-  <meta name="theme-color" content="#112925">
+  <meta name="description" content="MuntadharBuilds is an independent software studio building tools for customer support over text. Explore the invitation-only Layla texting pilot.">
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/site.css">
   <title>MuntadharBuilds — Independent software studio</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --paper: #f6f8f4;
-      --ink: #132e29;
-      --muted: #475c55;
-      --line: #d5dfd5;
-      --deep: #112925;
-      --mint: #c7f1d0;
-      font: 100%/1.6 system-ui, sans-serif;
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; color: var(--ink); background: var(--paper); }
-    a { color: inherit; text-underline-offset: .22em; }
-    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-    .wrap { width: min(70rem, calc(100% - 3rem)); margin-inline: auto; }
-    .skip { position: absolute; left: 1rem; top: -5rem; z-index: 1; padding: .6rem 1rem; background: white; }
-    .skip:focus { top: .5rem; }
-    .dark { color: #f7fbf5; background: var(--deep); }
-    .topbar { border-bottom: 1px solid #456059; }
-    .topbar .wrap, footer .wrap {
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.3rem;
-    }
-    .topbar .wrap { min-height: 4.75rem; }
-    .brand { display: inline-flex; gap: .65rem; align-items: center; font-weight: 700; letter-spacing: -.035em; text-decoration: none; }
-    .mark { display: grid; place-items: center; width: 2rem; aspect-ratio: 1; background: var(--mint); color: var(--deep); border-radius: .42rem; font: 700 .92rem/1 Georgia, serif; }
-    nav a, footer a { display: inline-flex; align-items: center; min-height: 44px; font-size: .93rem; }
-    .hero {
-      background: radial-gradient(ellipse at 91% 23%, #23483e 0, transparent 58%), var(--deep);
-    }
-    .hero .wrap { padding-block: clamp(3.3rem, 8vw, 7.6rem) clamp(3.8rem, 8vw, 7rem); }
-    .label { display: block; margin: 0 0 1.1rem; color: #3d6455; font-size: .84rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 750; }
-    .hero .label { color: var(--mint); }
-    h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.02; letter-spacing: -.055em; margin: 0; }
-    h1 { font-size: clamp(3rem, 8vw, 6.8rem); max-width: 13ch; }
-    h1 span { color: var(--mint); }
-    h2 { font-size: clamp(2.5rem, 5vw, 4.1rem); }
-    .hero p { margin: 1.35rem 0 1.75rem; max-width: 36rem; color: #d3e5da; font-size: clamp(1.06rem, 2vw, 1.24rem); }
-    .button { display: inline-flex; align-items: center; min-height: 47px; padding: .55rem 1.15rem; border-radius: .45rem; font-weight: 720; text-decoration: none; }
-    .primary { background: var(--mint); color: var(--deep); }
-    .primary:hover { background: #e6f8e9; }
-    .project { padding-block: clamp(2.8rem, 7vw, 6rem); display: grid; grid-template-columns: 1fr 1.04fr; align-items: center; gap: clamp(2rem, 7vw, 6rem); }
-    .project .copy { margin: 1rem 0 1.4rem; color: var(--muted); max-width: 35rem; }
-    .secondary { border: 1px solid #698276; }
-    .secondary:hover { background: #eaf2e8; }
-    figure { min-width: 0; margin: 0; background: #e9f0e7; border: 1px solid var(--line); border-radius: .85rem; padding: clamp(1rem, 3vw, 1.9rem); }
-    figcaption { display: block; font-weight: 720; font-size: .92rem; padding: 0 0 .75rem; border-bottom: 1px solid #c8d7cd; }
-    .exchange { display: grid; justify-items: start; gap: .85rem; padding-top: 1rem; }
-    .exchange p { max-width: min(100%, 26rem); margin: 0; background: #fff; border-radius: .28rem .7rem .7rem .7rem; padding: .7rem .88rem; }
-    .exchange p:first-child { justify-self: end; background: #20493e; color: white; border-radius: .7rem .28rem .7rem .7rem; }
-    .exchange strong { display: block; font-size: .85rem; }
-    footer { border-top: 1px solid var(--line); font-size: .94rem; }
-    footer .wrap { padding-block: 1rem; }
-    footer span { color: var(--muted); }
-    @media (max-width: 44rem) {
-      .wrap { width: calc(100% - 2rem); }
-      .topbar .wrap { min-height: 4rem; }
-      .project { grid-template-columns: 1fr; }
-      footer a { overflow-wrap: anywhere; }
-    }
-  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="topbar dark">
-    <div class="wrap">
-      <a class="brand" href="/" aria-current="page"><span class="mark" aria-hidden="true">M</span>MuntadharBuilds</a>
-      <nav aria-label="Main navigation"><a href="#work">Current work</a></nav>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="/" aria-current="page"><span class="mark" aria-hidden="true"></span>MuntadharBuilds</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="mailto:muntadhar@muntadharbuilds.com">Contact</a>
+      </nav>
     </div>
   </header>
-  <main id="main">
-    <section class="hero dark" aria-labelledby="intro">
-      <div class="wrap">
-        <span class="label">Independent software studio</span>
-        <h1 id="intro">Software for <span>everyday work.</span></h1>
-        <p>I’m Muntadhar. I build tools that help people manage customer messages and follow up when a conversation needs their attention.</p>
-        <a class="button primary" href="#work">See what I’m building</a>
+  <main id="main" tabindex="-1">
+    <section class="wrap home-hero" aria-labelledby="intro">
+      <div class="hero-copy">
+        <p class="eyebrow">Independent software studio</p>
+        <h1 id="intro">Customer support, <span>over text.</span></h1>
+        <p class="lead">I’m Muntadhar. I build tools that help people answer routine customer questions and follow up when a conversation needs their attention.</p>
+        <a class="button" href="/pilot/">Explore the Layla pilot <span aria-hidden="true">→</span></a>
       </div>
-    </section>
-    <section class="wrap project" id="work" aria-labelledby="project-title">
-      <div>
-        <span class="label">Current project</span>
-        <h2 id="project-title">Layla texting pilot</h2>
-        <p class="copy">An invitation-only demo for AI-assisted customer support by text. Testers ask fictional support questions to see how routine replies work and when a conversation should go to a person.</p>
-        <a class="button secondary" href="/pilot/">Explore the texting pilot</a>
-      </div>
-      <figure>
-        <figcaption>Example support exchange</figcaption>
-        <div class="exchange">
-          <p><strong>Tester</strong> Can someone help with a return?</p>
-          <p><strong>Layla Pilot</strong> I can walk you through a return in this demo. Which fictional item would you like to return?</p>
+      <figure class="product-preview">
+        <div class="preview-card">
+          <figcaption class="preview-header">
+            <span class="preview-identity"><span class="layla-mark" aria-hidden="true">L</span> Layla Pilot</span>
+            <span class="preview-label">Example conversation</span>
+          </figcaption>
+          <ol class="preview-thread" role="list">
+            <li class="preview-turn preview-turn-outbound">
+              <span class="speaker">Tester</span>
+              <p>Could someone help with a return?</p>
+            </li>
+            <li class="preview-turn">
+              <span class="speaker">Layla Pilot</span>
+              <p>I can help with that. Which item would you like to return?</p>
+            </li>
+            <li class="preview-turn preview-turn-outbound">
+              <span class="speaker">Tester</span>
+              <p>Can I talk to a person about it?</p>
+            </li>
+          </ol>
+          <div class="preview-footer"><span class="handoff-icon" aria-hidden="true">↳</span> Example handoff to a person</div>
         </div>
       </figure>
     </section>
+    <section class="project-band" id="work" aria-labelledby="project-title">
+      <div class="wrap project">
+        <div>
+          <p class="eyebrow">Current project</p>
+          <h2 id="project-title">Layla texting pilot</h2>
+        </div>
+        <div>
+          <p>An invitation-only demo for AI-assisted customer support. Invited testers can use fictional questions to see how Layla handles routine replies and when a conversation should go to a person.</p>
+          <a class="text-link" href="/pilot/">See how the pilot works <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer>
-    <div class="wrap"><span>MuntadharBuilds</span><a href="mailto:muntadhar@muntadharbuilds.com">muntadhar@muntadharbuilds.com</a></div>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><a class="footer-brand" href="/">MuntadharBuilds</a><p>Built by Muntadhar Al-Hassuni</p></div>
+      <nav aria-label="Footer">
+        <a href="mailto:muntadhar@muntadharbuilds.com">Email</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">SMS terms</a>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>

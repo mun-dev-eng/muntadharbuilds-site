@@ -1,6 +1,9 @@
 *
 !index.html
-!pilot.css
+!site.css
+!favicon.png
+!manrope-latin.woff2
+!OFL-Manrope.txt
 !pilot/
 !pilot/index.html
 !privacy/
